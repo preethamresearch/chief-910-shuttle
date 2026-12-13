@@ -1,0 +1,36 @@
+# Challenge input data — supplied by the organisers, ~41 MB.
+# Drop the original `data/` and `practice/data/` folders back in to run.
+data/
+practice/data/
+
+# The illustrated story PDF — organiser material, not ours to redistribute.
+*.pdf
+
+# Regenerable in one command, so not worth versioning.
+baseline-1000.jsonl
+baseline-10000.jsonl
+bench-*.jsonl
+answers.jsonl
+*-supplied.jsonl
+practice/people-*.jsonl
+practice/memory-*.jsonl
+practice/context-*.jsonl
+practice/rush-*.jsonl
+
+# Run artefacts
+*.log
+agree-*.txt
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Demo production — script, voice track, recordings. Never published.
+demo-assets/
